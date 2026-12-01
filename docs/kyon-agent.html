@@ -405,7 +405,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <li>Enter an <strong>API key</strong> if needed; a local server usually needs none.</li>
 <li>Choose the <strong>API shape</strong>: <strong>OpenAI compatible</strong> or <strong>Anthropic Messages</strong>.</li>
 <li>Under <strong>Who sees what is sent</strong>, choose <strong>Only me: private</strong> or <strong>A model provider</strong>. The address suggests one: this Mac and private network addresses count as private.</li>
-<li>Add models by <strong>Model name</strong>, with an optional <strong>Model alias</strong> for the picker, or click <strong>Fetch models</strong> to ask the endpoint. Then click <strong>Add endpoint</strong>.</li>
+<li>Add models by <strong>Model name</strong>, with an optional <strong>Model alias</strong> for the picker. Once you click into a model's name, Kyon asks the endpoint which models it serves, as Ollama and most servers and providers can say, and lists those that fit what you type under the field: click one, or pick it with <kbd>↓</kbd> and <kbd>↑</kbd> and press <kbd>Return</kbd>. <strong>Fetch models</strong> asks too, and offers each model not listed yet as a button. Then click <strong>Add endpoint</strong>.</li>
 </ol>
 <p>To change an endpoint, click <strong>Edit</strong> on its card. <strong>Remove endpoint</strong> in the same dialog takes it out of your settings, and out of being the default model if it was; its key stays in the keychain.</p>
 <p><strong>Auth token command</strong> runs a command that prints the key, such as <code>op read op://Private/OpenAI/key</code>, and <strong>Token TTL in seconds</strong> sets how long its output is reused (0: never). <strong>Extra header name</strong> and <strong>Extra header value</strong> add a header a gateway needs. Keys are kept in the macOS keychain, not the settings file, and go only to their own endpoint.</p>
@@ -503,7 +503,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 
     </article>
     <nav class="pager" aria-label="Chapters"><a class="prev" href="coding-agents.html"><span>Previous</span>Coding agents</a><a class="next" href="code.html"><span>Next</span>Code, review and documents</a></nav>
-    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.34</span></footer>
+    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.35</span></footer>
   </main>
   <nav class="toc" aria-label="On this page"><p class="group">On this page</p><ul><li><a href="#ai-switch">Turning AI on and off</a></li><li><a href="#conversations">Talking to Kyon&#x27;s agent</a></li><li><a href="#tools">What the agent can do, and how much it asks</a></li><li><a href="#answering">Answering with a coding agent or a model</a></li><li><a href="#private">Private models and private folders</a></li><li><a href="#rules">Rules files</a></li><li><a href="#mcp">MCP servers</a></li><li><a href="#indexing">Indexing a codebase</a></li><li><a href="#history">Past conversations</a></li><li><a href="#active-ai">Active AI suggestions</a></li><li><a href="#omnigent">Omnigent agents</a></li><li><a href="#limits">Limits</a></li></ul></nav>
 </div>
