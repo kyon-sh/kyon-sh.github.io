@@ -370,7 +370,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <p>A tab that is waiting for you carries a blue dot, along the top and in the vertical list alike. A tab waits when an agent in it is asking something, when an agent's answer has not been read yet, or when it rang the bell. <strong>Sort tabs by agent status</strong> keeps tabs whose agent needs you first.</p>
 <p>Hover a tab to see its card: what its agent is doing, its title, branch (with its open pull request's number, which opens the pull request when clicked) and folder, what kind of session it is, and the lines changed there.</p>
 <h3>Names and colours</h3>
-<p>Tabs take their title from the shell until you use <strong>Rename tab</strong>. <strong>Reset tab name</strong> undoes a rename.</p>
+<p>Tabs take their title from the shell until you use <strong>Rename tab</strong>. <strong>Reset tab name</strong> undoes a rename. In the vertical list showing a row for each pane, a tab's name is the title of its first row, unless you gave that pane a name of its own with <strong>Rename pane</strong>, which names one pane of a tab.</p>
 <p>Right-click a tab for its menu. Along with renaming, closing, copying the branch or working directory, and saving the tab as a configuration, it has a row of colours. With several panes in a tab, opening the menu from a pane's row colours that pane. <strong>Cycle tab colour</strong> steps through the colours from the keyboard.</p>
 <h3>Colouring tabs by rule</h3>
 <p>Rules let a tab change colour by what it is doing, such as turning red while it is on a production machine. Write them in your settings file: <strong>Tab color rules</strong> in Settings › Appearance › Layout has an <strong>Edit in settings file</strong> link.</p>
@@ -432,6 +432,17 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <p><strong>Keyboard shortcuts</strong> lists every command with its keys, including commands with none. To change a binding, use Settings › Terminal › Keyboard shortcuts, or <strong>Open keybindings file</strong>.</p>
 </section>
 
+<section id="fields">
+<h2>Typing in a field</h2>
+<p>Every field you type into edits the same way: the palette and every list it opens, such as <strong>Rename tab</strong>, <strong>Rename pane</strong> and the folder an agent starts in; the search in Settings and on its shortcuts page; the explorer's filter and <strong>Look through a path</strong>; the search beside your sessions and its folders; the filter over your conversations; the theme chooser's search; the connection forms; the find bar in the editor; the text and address of a link or picture; a comment; and, in a review, the <strong>Compare with</strong> picker and the commit message.</p>
+<ul>
+<li><kbd>←</kbd> and <kbd>→</kbd> move the caret, <kbd>⌥←</kbd> and <kbd>⌥→</kbd> by a word, and <kbd>⌘←</kbd> and <kbd>⌘→</kbd>, or <kbd>Home</kbd> and <kbd>End</kbd>, to either end. Hold <kbd>⇧</kbd> to select as it moves.</li>
+<li><kbd>⌫</kbd> deletes the character before the caret or what is selected, <kbd>⌥⌫</kbd> a word, and <kbd>⌘⌫</kbd> back to the start.</li>
+<li><kbd>⌘A</kbd>, <kbd>⌘C</kbd>, <kbd>⌘X</kbd> and <kbd>⌘V</kbd> select all, copy, cut and paste. Off the Mac, use <kbd>Ctrl</kbd> in place of <kbd>⌘</kbd>.</li>
+</ul>
+<p>In the address of a link, <kbd>→</kbd> at the end takes the address offered, as <kbd>⇥</kbd> does. The search beside your sessions and a commit message hold several lines: <kbd>⇧↩</kbd> starts a new one where the caret is.</p>
+</section>
+
 <section id="appearance">
 <h2>Themes and appearance</h2>
 <p>A theme and text size that suit you make long sessions easier on the eyes.</p>
@@ -449,7 +460,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <p>Change Kyon in the Settings tab or in a plain text file, whichever suits you.</p>
 <h3>The Settings tab</h3>
 <p>Press <kbd>⌘,</kbd> (<strong>Open settings</strong>) to open Settings in a tab, or switch to it if it is already open. Its search field finds a setting by name. A change takes effect at once and is saved to your settings file. <a href="settings.html">Settings</a> lists every setting.</p>
-<p>Its text fields, and those in its dialogs, edit like any other: <kbd>←</kbd> and <kbd>→</kbd> move the caret, <kbd>⌥←</kbd> and <kbd>⌥→</kbd> by a word, <kbd>⌘←</kbd> and <kbd>⌘→</kbd> to either end, with <kbd>⇧</kbd> to select as it goes; <kbd>⌥⌫</kbd> and <kbd>⌘⌫</kbd> delete a word or back to the start; <kbd>⌘A</kbd>, <kbd>⌘C</kbd>, <kbd>⌘X</kbd> and <kbd>⌘V</kbd> select all, copy, cut and paste. An API key typed in is never copied out.</p>
+<p>Its text fields, and those in its dialogs, edit like any other: see <a href="#fields">Typing in a field</a>. An API key typed in is never copied out.</p>
 <h3>The settings file</h3>
 <p>Settings are stored in <code>settings.toml</code>. The Kyon menu's <strong>Settings Files</strong> submenu has the commands for it:</p>
 <ul>
@@ -482,9 +493,9 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 
     </article>
     <nav class="pager" aria-label="Chapters"><a class="prev" href="getting-started.html"><span>Previous</span>Getting started</a><a class="next" href="terminal.html"><span>Next</span>The terminal</a></nav>
-    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.38</span></footer>
+    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.39</span></footer>
   </main>
-  <nav class="toc" aria-label="On this page"><p class="group">On this page</p><ul><li><a href="#tabs">Tabs</a></li><li><a href="#panes">Panes</a></li><li><a href="#windows">Windows</a></li><li><a href="#configurations">Layouts and launch configurations</a></li><li><a href="#palette">The command palette</a></li><li><a href="#appearance">Themes and appearance</a></li><li><a href="#settings">Settings and the settings file</a></li><li><a href="#restore">Restoring after a restart or a crash</a></li><li><a href="#quitting">Quitting and closing</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p class="group">On this page</p><ul><li><a href="#tabs">Tabs</a></li><li><a href="#panes">Panes</a></li><li><a href="#windows">Windows</a></li><li><a href="#configurations">Layouts and launch configurations</a></li><li><a href="#palette">The command palette</a></li><li><a href="#fields">Typing in a field</a></li><li><a href="#appearance">Themes and appearance</a></li><li><a href="#settings">Settings and the settings file</a></li><li><a href="#restore">Restoring after a restart or a crash</a></li><li><a href="#quitting">Quitting and closing</a></li></ul></nav>
 </div>
 <script>
 // The contents start folded on a narrow screen, open on a wide one.
