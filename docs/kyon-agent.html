@@ -347,9 +347,9 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <p>Kyon's agent reads your project, edits files and runs commands, in a pane of its own or in the terminal you are already using.</p>
 <h3>In a pane</h3>
 <ul>
-<li><strong>New agent conversation</strong> (<kbd>⌘I</kbd>) opens one in a new tab. <strong>Agent beside this pane</strong> and <strong>Agent below this pane</strong> (Session › Agent Pane) open one next to your work.</li>
+<li><strong>New agent conversation</strong> (<kbd>⌘I</kbd>) opens one in a new tab. <strong>Agent beside this pane</strong> and <strong>Agent below this pane</strong> (Agent › Open an agent beside, Open an agent below) open one next to your work.</li>
 <li>The line under the prompt shows the model, whether it is working (<kbd>esc</kbd> stops it) and the tokens used.</li>
-<li>Session › Conversation has <strong>Change the model for this conversation</strong>, <strong>Show what tools returned</strong> and <strong>Clear this conversation</strong> (<kbd>⌘⇧K</kbd>).</li>
+<li>Agent › Conversation has <strong>Change model</strong>, <strong>Show tool output</strong> and <strong>Clear</strong> (<kbd>⌘⇧K</kbd>). In the command palette they are <strong>Change the model for this conversation</strong>, <strong>Show what tools returned</strong> and <strong>Clear this conversation</strong>.</li>
 </ul>
 <h3>In the terminal</h3>
 <p>Write in the terminal's input and press <kbd>⌘↩</kbd> (<strong>Ask an agent about what is written</strong>):</p>
@@ -415,7 +415,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <section id="private">
 <h2>Private models and private folders</h2>
 <p>Mark folders whose contents only a model of your own may read, and Kyon's agent keeps to such a model whenever it works there.</p>
-<p>Run <strong>Mark this folder private, or not: Kyon's agent there uses only a private model</strong> (Session › Every Agent) for the folder in front, or edit <strong>Private places</strong> in Settings › Agent › Agent: a path, <code>HOST:path</code> on a remote host, or <code>HOST:</code> for all of one.</p>
+<p>Run <strong>Mark this folder private, or not: Kyon's agent there uses only a private model</strong> (Agent › Private folder) for the folder in front, or edit <strong>Private places</strong> in Settings › Agent › Agent: a path, <code>HOST:path</code> on a remote host, or <code>HOST:</code> for all of one.</p>
 <p>In a private place, Kyon's agent:</p>
 <ul>
 <li>uses only a model marked private, never a coding agent, whatever <strong>Ask with</strong> says;</li>
@@ -468,7 +468,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <section id="history">
 <h2>Past conversations</h2>
 <p>Conversations are kept as each turn ends, so you can pick one up later.</p>
-<p>Open one from Session › <strong>Past agent conversations</strong>, or from <strong>Left Panel: Agent conversations</strong> (<kbd>⌃2</kbd>), which lists open and past ones beside your panes. <strong>Preferred layout when opening existing agent conversations</strong> chooses a new tab or a split pane; <strong>Show conversation history in tools panel</strong> hides or shows the list. Both are in Settings › Agent › Agent.</p>
+<p>Open one from Agent › <strong>Past conversations</strong>, or from <strong>Left Panel: Agent conversations</strong> (<kbd>⌃2</kbd>), which lists open and past ones beside your panes. <strong>Preferred layout when opening existing agent conversations</strong> chooses a new tab or a split pane; <strong>Show conversation history in tools panel</strong> hides or shows the list. Both are in Settings › Agent › Agent.</p>
 </section>
 
 <section id="active-ai">
@@ -487,7 +487,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <li>Set <strong>Omnigent server</strong> in Settings › Agent › Models › Omnigent backend; empty uses <code>KYON_OMNIGENT_URL</code>, else <code>http://localhost:6767</code>. <strong>Test connection</strong> checks it. Nothing is sent until you test it or ask one of its agents something.</li>
 <li>Pick <strong>Omnigent · Claude</strong>, <strong>Omnigent · Codex</strong> or your own with <strong>Change the model for this conversation</strong>.</li>
 <li>Make your own with <strong>New agent</strong> in Settings › Agent › Profiles › Custom agents: a persona on a harness the server runs, or a folder holding a whole agent package.</li>
-<li><strong>Start an omnigent agent</strong> (Session menu) runs <strong>Omnigent command</strong> (empty: <code>omnigent</code>) in <strong>Omnigent works in</strong>, or the current tab's folder.</li>
+<li><strong>Start an omnigent agent</strong> (Agent › Start › omnigent) runs <strong>Omnigent command</strong> (empty: <code>omnigent</code>) in <strong>Omnigent works in</strong>, or the current tab's folder.</li>
 </ul>
 </section>
 
@@ -503,7 +503,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 
     </article>
     <nav class="pager" aria-label="Chapters"><a class="prev" href="coding-agents.html"><span>Previous</span>Coding agents</a><a class="next" href="code.html"><span>Next</span>Code, review and documents</a></nav>
-    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.41</span></footer>
+    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.42</span></footer>
   </main>
   <nav class="toc" aria-label="On this page"><p class="group">On this page</p><ul><li><a href="#ai-switch">Turning AI on and off</a></li><li><a href="#conversations">Talking to Kyon&#x27;s agent</a></li><li><a href="#tools">What the agent can do, and how much it asks</a></li><li><a href="#answering">Answering with a coding agent or a model</a></li><li><a href="#private">Private models and private folders</a></li><li><a href="#rules">Rules files</a></li><li><a href="#mcp">MCP servers</a></li><li><a href="#indexing">Indexing a codebase</a></li><li><a href="#history">Past conversations</a></li><li><a href="#active-ai">Active AI suggestions</a></li><li><a href="#omnigent">Omnigent agents</a></li><li><a href="#limits">Limits</a></li></ul></nav>
 </div>
