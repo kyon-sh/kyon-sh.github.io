@@ -481,6 +481,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 <p>Your windows, tabs and panes come back when you start Kyon again, even if it stopped unexpectedly.</p>
 <p>With <strong>Restore the last session</strong> on (the default, in Settings › Terminal › General), Kyon reopens every window where it was, with its tabs and panes. The layout is saved whenever it changes, so a crash loses little. A restored terminal shows its last blocks of output, read-only. <strong>Restored history</strong> sets how many.</p>
 <p>With <strong>Keep shells running</strong> on (the default), terminals run in a separate session host. After a crash, a shell and what it was doing go on, and the pane comes back to it. When you quit, the shells end unless you choose to keep them, and the tabs come back with new shells in the same places.</p>
+<p>Updating Kyon keeps the shells running: once the old version has quit, the new version's session host takes them over. If two versions of Kyon run at the same time, the session host stays with the one that started it, and the other uses it as it is.</p>
 <p>If Kyon fails to start twice in a row, the next launch begins with an empty window rather than opening the saved session again.</p>
 </section>
 
@@ -494,7 +495,7 @@ ul.cards span { color: var(--muted); font-size: .95rem; line-height: 1.45; }
 
     </article>
     <nav class="pager" aria-label="Chapters"><a class="prev" href="getting-started.html"><span>Previous</span>Getting started</a><a class="next" href="terminal.html"><span>Next</span>The terminal</a></nav>
-    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.43</span></footer>
+    <footer class="foot"><span>© Ryowave</span><span class="version">for Kyon 0.2.44</span></footer>
   </main>
   <nav class="toc" aria-label="On this page"><p class="group">On this page</p><ul><li><a href="#tabs">Tabs</a></li><li><a href="#panes">Panes</a></li><li><a href="#windows">Windows</a></li><li><a href="#configurations">Layouts and launch configurations</a></li><li><a href="#palette">The command palette</a></li><li><a href="#fields">Typing in a field</a></li><li><a href="#appearance">Themes and appearance</a></li><li><a href="#settings">Settings and the settings file</a></li><li><a href="#restore">Restoring after a restart or a crash</a></li><li><a href="#quitting">Quitting and closing</a></li></ul></nav>
 </div>
